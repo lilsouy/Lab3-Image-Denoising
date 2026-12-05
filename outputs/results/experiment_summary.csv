@@ -1,0 +1,7 @@
+,PSNR,PSNR,SSIM,SSIM,Processing_Time
+,mean,std,mean,std,mean
+Method,,,,,
+Gaussian,25.2288,0.6513,0.4011,0.0159,0.0002
+Median,23.9044,0.2604,0.3863,0.0136,0.0007
+NLM,25.4764,0.5716,0.8015,0.0119,0.2955
+Original,19.5555,0.5874,0.1059,0.0085,0.0

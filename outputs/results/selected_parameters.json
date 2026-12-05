@@ -1,0 +1,12 @@
+{
+    "Median": {
+        "ksize": 7
+    },
+    "Gaussian": {
+        "ksize": 7,
+        "sigma": 0
+    },
+    "NLM": {
+        "h": 35
+    }
+}

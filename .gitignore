@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+Dataset/downloads/
+Dataset/test/
+Dataset/train/
+Dataset/valid/

@@ -1,0 +1,22 @@
+{
+    "Development_Pairs": 1024,
+    "Development_Scenes": 32,
+    "Test_Pairs": 1280,
+    "Test_Scenes": 40,
+    "Tuning_Pairs": 128,
+    "Crops_Per_Scene_For_Tuning": 4,
+    "Random_State": 42,
+    "Selection_Criterion": "Highest mean SSIM on development tuning sample",
+    "Selected_Parameters": {
+        "Median": {
+            "ksize": 7
+        },
+        "Gaussian": {
+            "ksize": 7,
+            "sigma": 0
+        },
+        "NLM": {
+            "h": 35
+        }
+    }
+}
